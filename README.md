@@ -306,6 +306,20 @@ The prototype can evolve toward:
 - Privacy-aware analytics
 
 ---
+Frontend Development – My Contribution
+
+I contributed to the frontend development of SHAYAK, focusing on building an interactive, user-friendly, and responsive interface.
+
+My Responsibilities:
+
+- Worked on developing and designing the frontend user interface.
+- Focused on creating clean, intuitive, and easy-to-navigate layouts.
+- Implemented frontend components to improve user interaction and overall usability.
+- Worked on connecting the user interface with the application's functionality.
+- Contributed to improving the overall visual experience and consistency of the platform.
+
+Role: Frontend Developer
+Project: SHAYAK – Welfare & Household Management Platform
 
 ## 📌 Project Status
 
